@@ -1,0 +1,36 @@
+let carrito = 0;
+
+function comprarAhora(){
+  alert("Bienvenido a LIMELIN STORE 🛍️");
+}
+
+function agregarCarrito(){
+
+  carrito++;
+
+  alert("Producto agregado al carrito 🛒");
+
+  console.log("Productos:", carrito);
+}
+
+const formulario = document.getElementById("formulario");
+
+formulario.addEventListener("submit", function(e){
+
+  e.preventDefault();
+
+  alert("Mensaje enviado correctamente ✅");
+
+});
+
+window.addEventListener("scroll", function(){
+
+  console.log("Scroll detectado");
+
+});
+
+setInterval(() => {
+
+  console.log("LIMELIN STORE ACTIVA");
+
+}, 5000);
